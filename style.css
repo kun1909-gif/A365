@@ -1,0 +1,671 @@
+@font-face {
+    font-family: first;
+    src: url(./FoundersGroteskWeb-Regular.woff2);
+}
+@font-face {
+    font-family: second;
+    src: url(./SaolDisplay-Regular.ttf);
+}
+@font-face {
+    font-family: third;
+    src: url(./SaolDisplay-Regular.otf);
+}
+
+*{ padding: 0;
+    margin: 0;
+    box-sizing:border-box ;
+}
+
+html,body{
+    height: 100%;
+    width: 100%;
+    overflow-x: hidden;
+    scrollbar-width: none;
+}
+
+
+nav{
+    height: 2vh;
+    width: 100vw;
+    display: flex;
+    justify-content: space-between;
+    position: relative;
+    color:#fff;
+    z-index: 999999999999999;
+    padding: 3vw 4vw;
+    mix-blend-mode: difference;
+    position: fixed;
+}
+
+nav svg{
+    height:3vw;
+    color: rgb(0, 0, 0);
+    mix-blend-mode: difference;
+    fill: white ;
+    justify-content: center;
+    mix-blend-mode: difference;
+
+
+
+}
+nav >#r1{
+
+    display: flex;
+    position: relative;
+    justify-content: center;
+    gap: 10vh;
+        mix-blend-mode: difference;
+
+}
+
+#Page1{
+
+    height: 90vh;
+    width: 100vw;
+    z-index: 99;
+    background-color: #FFFFFF;
+
+}
+#nav1{
+    width: 100vw;
+    height: 100vh;
+    align-items: center;
+    justify-content: center;
+    gap: 90px;
+    color: #000;
+    padding-top: 20px;
+}
+
+#nav1>video{
+    position: relative;
+    height: 85vh;
+    width: 85vw;
+    animation-duration: 1s;
+    align-items: center; 
+    text-align: center;  
+    left: 10%;
+    top: 7%;
+}
+
+
+
+#nav1>img{
+    position: relative;
+    height: 50px;
+    top: 50%;
+    animation-duration: 3s;
+    align-items: center; 
+    text-align: center;  
+    left: -36%;
+    top: 7%;
+
+    animation-name: jhula;
+    animation-duration:0.50s;
+    animation-timing-function: linear;
+    animation-iteration-count: infinite;
+    animation-direction: alternate;
+}
+@keyframes jhula {
+    0%{
+        transform: translateY(0);
+    }
+    100%{
+        transform: translateY(1.3vw);
+    }
+}
+
+#Page2{
+    height: 100vh;
+    width: 100vw;
+
+}
+
+#a1{
+    height: 60vh;
+    background-color: white;
+    text-align: center;
+}
+
+#a1>h1{
+    padding-top: 100px;
+    font-size: 40px;
+
+}
+#a2{
+    height: 40vh;
+    background-color: black;
+}
+ 
+
+#Page3{
+    height: 420vh;
+    width: 100vw;
+    background-color: #000;
+    color: whitesmoke;
+}
+
+
+#one-video{
+    height: 90vh;
+    width: 50vw;
+    position: relative;
+    left: 40vw;
+    top: -2%;
+    animation-duration: 50s;
+    scale: 0.99;
+}
+
+.one-video h2{
+    font-family: Founders Grotesk Regular;
+    font-weight: 100;
+    transition: all ease-in-out 0.5s;
+    margin-top: 3vw;
+    opacity: 0;
+
+}
+.one-video h2 i{
+    font-size: 1vw;
+}
+.one-video:hover video{
+    scale: 1.095;
+}
+.one-video:hover img{
+    scale: 1.095;
+}
+.one-video:hover h2{
+    opacity: 1;
+}
+#second-video{
+    height: 67vh;
+    width: 25vw;
+    position: relative;
+    left: 15vh;
+    top: -10%;
+
+}#third-video{
+    height: 77vh;
+    width: 30vw;
+    position: relative;
+    left: 60vw;
+    top: -6%;
+
+}#fourth-video{
+    height: 52vh;
+    width: 40vw;
+    position: relative;
+    left: 4vw;
+    top: -21%;
+
+}#fiveth-video{
+    height: 72vh;
+    width: 45vw;
+    position: relative;
+    top: -10%;
+    left: 9vw;
+
+}#sixth-video{
+    height: 40vh;
+    width: 28vw;
+    position: relative;
+    left: 60vw;
+    top: -24%;
+
+}
+#one-video>video{
+    position: relative;
+    height: 100%;
+    width: 100%;
+
+}
+#second-video>video{
+    position: relative;
+    height: 100%;
+    width: 100%;
+
+}
+#third-video>video{
+    position: relative;
+    height: 100%;
+    width: 100%;
+
+}#fourth-video>video{
+    position: relative;
+    height: 100%;
+    width: 100%;
+
+}#fiveth-video>video{
+    position: relative;
+    height: 100%;
+    width: 100%;
+
+}#sixth-video>video{
+    position: relative;
+    height: 100%;
+    width: 100%;
+
+}
+#b1{position: relative;
+    font-size: 25px;
+    font-weight: 400;
+    left: 10%;
+    top: -20%;
+    gap: 10px;
+}
+
+#b2{position: relative;
+    font-size: 30px;
+    top: 5vh;
+    left: 10%;
+    padding-top: 10px;
+    letter-spacing: 1px;
+}
+
+#b3{position: relative;
+    width: 80vh;
+    font-size: 65px;
+    left: 56%;
+    top: -150px;
+}
+
+
+    
+
+#b10{   position: relative;
+    font-size: 20px;
+    width: 55vh;
+    height: 10vh;
+    color: rgb(27, 26, 26);
+    border-radius: 30px 30px;
+    font-weight: 700;
+    top: -14%;
+    left: 40%;
+    background: #fcf8f8;
+    text-transform: capitalize;
+    border: 2px solid rgb(17, 17, 17);
+    
+}
+
+#b10:hover {
+    scale: 1.095;
+    animation-duration: 5.0s;
+    background-color: #000;
+    color: white;
+    border: 2px solid white;
+
+}
+
+
+#Page4{
+    height: 220vh;
+    width: 100%;
+    background:#B2B2B2;
+    padding-top: 25vh;
+    padding-left:20vh;
+}
+#Page4>img{
+    background-color: aqua;
+    height: 90vh;
+    width: 35vw;
+    position: relative;
+    left: 45vw;
+    top: -10vh;
+}
+
+#Page4>h1{
+    top: -105vh;
+    position: relative;
+    font-size: 120px;
+}
+#c1{
+    padding-top: 40px;
+    font-size: 27px;
+    position: relative;
+    top: -103vh;
+}
+
+
+#Page4>p{
+    position: relative;
+    top: -101vh;
+    font-size: 29px;
+    letter-spacing: 1px;
+    line-height: -3px;
+    padding-top: 10vh;
+}
+
+#c2{
+    width: 20vh;
+}
+
+#can{
+ position: relative;
+ top: -109vh;
+
+}
+#can>img{
+    position: relative;
+    height: 60vh;
+    width: 34vw;
+    top: 57vh;
+    left: -10vh;
+}
+#can>#c4{
+    position: relative;
+    padding-top: 4px;
+    padding-bottom: 4px;
+    font-size: 27px;
+    top: -50px;
+    left: 45%;
+}
+#can>p{
+    position: relative;
+    font-size: 29px;
+    letter-spacing: 1px;
+    line-height: -3px;
+    padding-top: 1vh;
+    left:45% ;
+
+}
+
+
+#can>.button{
+    position: relative;
+    height: 10vh;
+    width: 15vw;
+    border-radius:  20px 20px;
+    top: 30%;
+    left: 45%;
+    font-size: 20px;
+    color: rgb(9, 9, 9);
+    background-color: white;
+    border: 1PX solid rgb(10, 10, 10);
+    text-transform: uppercase;
+    animation: BACK;
+ }
+
+ #can>.button:hover{
+    background-color: black;
+    color: #fcf8f8;
+    scale: 1.02;
+    transition-duration: 0.10s;
+ }
+
+
+
+#Page5{
+    height: 100vh;
+    width: 100vw;
+    background-color: #fff;
+    padding-left: 30px;
+
+}
+#na1>p{
+    position: relative;
+    font-size: 50px;
+    letter-spacing: 1px;
+    line-height: -3px;
+    padding-top: 10vh;
+    text-align: left;
+    top: -25%;
+    left: 10%;
+    
+}
+#can111{
+    height: 189px;
+    width: 300px;
+    position: relative;
+    top: -60%;
+}
+
+
+#na2{position: relative;
+    height: 40vh;
+    width: 100%;
+    top: 15vh;
+    left: -1%;
+
+}
+
+#na2>img{
+    height: 300px;
+}
+ #Page6{
+    height: 300vh;
+    width: 100vw;
+    background-color: black;
+ }
+ #can11{
+    background-color:black;
+    height: 150vh;
+    width: 100%;
+    position: relative;
+    display: flex;
+ }
+
+ 
+
+ 
+#one-photo{
+    position: absolute ;
+    height: 200px;
+    width: 250px;
+    left: 20%;
+    top: 19%;
+    /* top: 1vw; */
+   }
+   #two-photo{
+       position: absolute;
+       top: 10%;
+   left: 35%;
+   height:50vw;
+   }
+   #three-photo{
+       position: absolute;
+       height: 20vw;
+       top: 19%;
+       right: 20%;
+       height: 200px;
+       width: 250px;
+
+   }
+   #four-photo{
+       position: absolute;
+       height: 30vw;
+       top: 45%;
+       left: 20%;
+       height: 250px;
+       width: 250px;
+   }
+   #five-photo{
+       position: absolute;
+       height: 250px;
+       width: 250px;
+       top: 45%;
+       right: 27%;
+   }
+
+ 
+ #can12{position: relative;
+    color: white;
+    top: 8vh;
+ }
+ #can12>h1{
+    position: relative;
+    font-size: 100px;
+    left: 37vw;
+    padding-bottom: 30px;
+ }
+
+ #can12>p{
+    position: relative;
+    font-size: 25px;
+    left: -1vw;
+    padding-bottom: 40px;
+    text-align: center;
+ }
+
+ #can13{
+    position: relative;
+    height: 60vh;
+    top: 20vh;
+    display:block;
+
+ }
+
+ #r11{
+    position: relative;
+    padding: 4px;
+    margin-top: 8px;
+    margin-bottom: 3px;
+    font-size: 40px;
+    border: none;
+    left:40vw;
+    color: #fff;
+    width: 60vh;
+    background-color: transparent;
+    border-bottom: 2px solid white;
+    margin-bottom: 30px;
+ }
+ #r11,#r12:placeholder-shown{
+    color: #fcf8f8;
+    font-size: 30px;
+ }
+ 
+ #r12{
+        position: relative;
+        padding: 4px;
+        margin-top: 8px;
+        margin-bottom: 3px;
+        font-size: 40px;
+        border: none;
+        left:12vw;
+        top: 28%;
+        color: #fff;
+        width: 60vh;
+        background-color: transparent;
+        border-bottom: 2px solid white;
+        margin-bottom: 30px;
+    
+     }
+
+     #can13>button{
+        position: relative;
+        height: 10vh;
+        width: 15vw;
+        border-radius:  20px 20px;
+        top: 60%;
+        left: -10%;
+        font-size: 20px;
+        color: white;
+        background-color: black;
+        border: 1PX solid white;
+     }
+     #can13>button:hover{
+        background-color: white;
+        color: #080707;
+        scale: 1.02;
+        transition-duration: 0.10s;
+     }
+
+     #Page7{
+       height: 120vh;
+       width: 100vw;
+       border-bottom: 2px solid black;
+     }
+     #Page7>h1{
+        position: relative;
+        font-size: 23vh;
+        text-align: center;
+        top: 20%;
+        font-family: third;
+        font-weight: 100;
+     }
+
+     #Page7>button{
+        position: relative;
+        height: 10vh;
+        width: 15vw;
+        border-radius:  20px 20px;
+        top: 30%;
+        left: 45%;
+        font-size: 20px;
+        color: rgb(9, 9, 9);
+        background-color: white;
+        border: 1PX solid rgb(10, 10, 10);
+        text-transform: uppercase;
+        animation: BACK;
+     }
+     #Page7>button:hover{
+        background-color: black;
+        color: #fcf8f8;
+        scale: 1.02;
+        transition-duration: 0.10s;
+     }
+ 
+    
+     
+     #Page8{
+        height: 80vh;
+        width: 100vw;
+        overflow-y: hidden;
+        overflow-x: hidden;
+     }
+
+     #Page8>p{
+        font-size: 29px;
+        padding-top: 20px;
+        padding-bottom: 20px;
+        padding-left: 30px;
+    
+
+    }
+     #tet1{
+        position: relative;
+        height: 40vh;
+        top:1% ;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 35vh;
+        font-size: 10px;
+        font-weight: 100;
+        font-family:  Founders Grotesk Regular;
+     }
+
+     #tet2{position: relative;
+        height: 20vh;
+        width: 100%;
+        background-color: #080707;
+    
+     }
+
+    .move{
+        display: flex;
+        animation-name: move;
+        animation-duration: 20s;
+        animation-timing-function: linear;
+        animation-iteration-count: infinite;
+        position: relative;
+        top: 40%;
+    }
+
+
+    .move>h3{
+        position: relative;
+        text-align: center;
+        top: 50%;
+        font-family: Founders Grotesk Regular;
+        font-size: 2.5vw;
+        text-transform: uppercase;
+        padding: 0 2.4vw;
+        color: #fff;
+    }
+    @keyframes move {
+        0%{
+            transform: translateX(0%);
+        }
+        100%{
+            transform: translateX(-100%);
+        }
+    }
+     
